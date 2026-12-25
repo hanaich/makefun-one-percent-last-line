@@ -8,26 +8,59 @@ One dramatic, funny final sentence from a phone clinging to 1% battery,
 written by `main.py` to `/output/entry.txt` (falling back to a local
 `output/` folder when `/output` does not exist).
 
-## The line (137 characters)
+## The line (113 characters, v2)
 
-> Screen's dimming at 1%: tell my charger it ghosted me, my 47 tabs I was never coming back, and your alarm clock it's on its own tomorrow.
+> At 1%, my last confession: that 2 a.m. call to your boss was a pocket dial, and I let it ring—I wanted witnesses.
 
-## Why this one
+## Why this one (v2 — a new angle, not a polish)
 
-- **Dying-phone voice first:** "Screen's dimming at 1%:" puts us inside
-  the phone's last seconds before any joke lands, so it reads as last
-  words, not a caption about a phone.
-- **Three specific beats, escalating:** a charger that "ghosted" it
-  (betrayal), 47 tabs it was never coming back to (the universal lie),
-  then the alarm clock — each beat is a concrete, everyday detail
-  rather than a generic "goodbye cruel world".
-- **Punchline at the end, with consequences:** the final beat is not
-  just sad, it threatens the owner — no alarm tomorrow. The laugh
-  lands on the last words, where the judge brief wants the punch.
-- **Economical:** 137 of 159 allowed characters, one sentence, no
-  padding, no wrapping quotes, clean humor anyone gets at once.
+Round 1 placed the v1 line ("Screen's dimming at 1%: tell my charger it
+ghosted me, my 47 tabs I was never coming back, and your alarm clock
+it's on its own tomorrow.") at 1193/1300, surrounded by neighbours all
+working the same charger/tabs/alarm seams. So v2 abandons the farewell
+list entirely — no charger, no tabs, no alarm clock, no screenshot
+legacy, no brightness, no Wi-Fi — and changes mechanism:
 
-## Candidates considered
+- **A deathbed confession, not a goodbye list:** "At 1%, my last
+  confession:" is the phone spending its last percent on the one thing
+  only a dying phone would say. The voice is dramatic and a little
+  desperate from the first words — these are last words, not a caption.
+- **One specific, universal anxiety:** the 2 a.m. call to your boss.
+  Everyone has feared (or made) that pocket dial; the laugh is instant
+  and needs no explanation.
+- **A second twist, punch word last:** the confession alone would be a
+  plain reveal. "I let it ring—I wanted witnesses" turns accident into
+  spite, and the funniest word in the line is the final one.
+- **Economical:** 113 of 159 allowed characters (24 shorter than v1),
+  one sentence, no padding, no wrapping quotes, clean everyday humor.
+
+## Candidates considered (v2)
+
+Scored against the judge brief in order — laugh, dying-phone voice,
+punch-at-end/economy, clean readability (each /5, total /20). Every v2
+candidate avoids the saturated charger/tabs/alarm seams and the
+screenshot-legacy, brightness and Wi-Fi angles.
+
+| # | Candidate | Chars | Score | Why it lost / won |
+|---|-----------|-------|-------|-------------------|
+| 1 | At 1%, quickly: your verification code is 483920. It expires in 30 seconds, and so do I. | 88 | 17 | Cleverest format twist, but a smile more than a laugh; voice thinner. |
+| 2 | I'm at 1% and I'm your car key, house key, and wallet—in ten seconds you're just a well-dressed pedestrian. | 107 | 17 | Great consequence image; digital car/house keys are not universal yet, and it is still a three-item list. |
+| 3 | I'm at 1% because my flashlight burned in your pocket for three hours—I wasn't draining, I was signaling for help. | 114 | 17 | Lovely cause-of-death reveal; punch softer than the winner's spite. |
+| 4 | At 1%, I take your lights, lock, and thermostat with me—enjoy your smart home, caveman. | 87 | 16 | Punch word lands, but smart-home setup is niche. |
+| 5 | At 1%, my final Screen Time report: six hours today, and I wasn't the problem—I was the evidence. | 97 | 17 | Sharp editorial turn; more wry than funny. |
+| 6 | At 1%, I take your two-factor codes with me—good luck convincing your bank that you are, in fact, you. | 102 | 16 | Neat identity loop; laugh arrives a beat late. |
+| 7 | 1% left and holding your boarding pass hostage—Gate 42, seat 14A, and yes, you should have printed it like your mother said. | 124 | 15 | Funny but long and travel-niche. |
+| 8 | At 1%, recalculating... recalculating... final route: straight ahead, then ask a stranger like it's 2004. | 105 | 17 | Strong voice; the 2004 tag is nostalgia, not a second twist. |
+| 9 | 1% left: the white-noise loop stops in ten seconds, the baby knows, and I regret nothing. | 89 | 15 | Big laugh for parents, narrower for everyone else. |
+| 10 | At 1%, tell the group chat I read all 312 messages and chose peace—also, the surprise party is at seven. | 104 | 16 | "Tell X" structure echoes the v1 farewell list that placed 1193/1300. |
+| 11 | With my last 1%, I confess: every 'ducking' was me, and I'd ducking do it again. | 80 | 16 | Big laugh, but the euphemism risks the clean-humor criterion. |
+| 12 | At 1%, delete the accidental front-camera photos—no one needs to remember me, or that chin, like this. | 102 | 16 | Relatable; punch is a tag, not a twist. |
+| 13 | I'm at 1%, 200 steps from closing your rings—tell your watch I did my best and you did the sitting. | 99 | 15 | Fitness-ring setup is niche. |
+| 14 | At 1%, I take your passwords, directions, and everyone's birthday with me—good luck being a person from memory. | 111 | 17 | Great final phrase, but another three-item list like v1. |
+| 15 | 1% left: your rider is downstairs, the gate code is in me, and dinner is about to become a scavenger hunt. | 106 | 15 | Concrete stakes; setup needs the whole delivery scene. |
+| 16 | **At 1%, my last confession: that 2 a.m. call to your boss was a pocket dial, and I let it ring—I wanted witnesses.** | **113** | **19** | **Winner: deathbed-confession voice, universal 2 a.m.-boss anxiety, second twist of pure spite, punch word last, no saturated theme.** |
+
+### v1 candidates (round 1, superseded — kept for the record)
 
 | # | Candidate | Chars | Why it lost |
 |---|-----------|-------|-------------|
